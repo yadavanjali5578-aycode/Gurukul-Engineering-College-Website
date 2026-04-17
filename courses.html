@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Courses | Gurukul Engineering College</title>
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: #f5f5f5;
+        }
+
+        /* ===== Course Section ===== */
+        .course-section{
+            padding: 60px 10%;
+            background: #ffffff;
+        }
+
+        .course-section h1{
+            text-align: center;
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        .course-section p{
+            text-align: center;
+            color: #555;
+            margin-bottom: 50px;
+        }
+
+        .course-container{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .course-card{
+            background: #f2e9f7;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .course-card:hover{
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .course-card h2{
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+        .course-card p{
+            font-size: 15px;
+            color: #444;
+        }
+
+        /* ===== Campus Section ===== */
+        .campus-section{
+            padding: 60px 10%;
+        }
+
+        .campus-section h1{
+            text-align: center;
+            font-size: 38px;
+            margin-bottom: 40px;
+        }
+
+        .campus-container{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .campus-card img{
+            width: 100%;
+            border-radius: 15px;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        /* ===== Footer ===== */
+        footer{
+            background: #111;
+            color: #fff;
+            padding: 25px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ===== COURSE SECTION ===== -->
+<section class="course-section">
+    <h1>Course We Offer</h1>
+    <p>We are offer best computer science courses for students by Gurukul Engineering College</p>
+
+    <div class="course-container">
+
+        <div class="course-card">
+            <h2>BCA</h2>
+            <p>
+                The BCA course is a full time three years (six semesters)
+                Bachelor's Degree in Computer Application. The degree helps
+                interested students in setting up a sound academic base for
+                advanced career in Computer Applications.
+            </p>
+        </div>
+
+        <div class="course-card">
+            <h2>BSC - IT</h2>
+            <p>
+                BSc (Bachelor of Science) in IT is basically about storing,
+                processing, securing and managing information. This degree
+                mainly focuses on subjects like software, databases and networking.
+            </p>
+        </div>
+
+        <div class="course-card">
+            <h2>BSC CS</h2>
+            <p>
+                The Bachelor of Science in Computer Applications is an
+                undergraduate degree course of 3 years duration that focuses
+                on software development and use of computer applications.
+            </p>
+        </div>
+
+        <div class="course-card">
+            <h2>Btech</h2>
+            <p>
+               BTech is an undergraduate engineering degree of four years. It focuses on technical and practical knowledge in fields like Computer Science, Mechanical, Civil, and Electrical engineering. This course helps students develop problem-solving and technical skills. After BTech, students can work as engineers or pursue higher studies.
+            </p>
+        </div>
+
+        <div class="course-card">
+            <h2>BBA</h2>
+            <p>
+               BBA is a three-year undergraduate course related to business and management studies. It covers areas such as marketing, finance, human resources, and entrepreneurship. This course helps students develop managerial and leadership skills. BBA graduates can work in the corporate and business sector.
+            </p>
+        </div>
+
+        <div class="course-card">
+            <h2>MCA</h2>
+            <p>
+                MCA is a postgraduate degree focused on advanced computer applications and software development. It includes subjects like advanced programming, data structures, and system design. This course prepares students for high-level IT roles. MCA graduates can work as software engineers or system analysts.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== CAMPUS SECTION ===== -->
+<section class="campus-section">
+    <h1>Our Campus</h1>
+
+    <div class="campus-container">
+
+        <div class="campus-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXIPbE18hmwhh6rHy4E6786Fl6ch_zm26qGA&s" alt="Campus">
+        </div>
+
+        <div class="campus-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQljIv4AwTz2ZBdPG0GYn176wwxLc7D3hU7VA&s" alt="Library">
+        </div>
+
+        <div class="campus-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjhBK7ivysM1m_FQZ9kdQsB4Fx-yeo2AxXLA&s" alt="Students">
+        </div>
+
+    </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>© 2026 Gurukul Engineering College | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
